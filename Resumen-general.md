@@ -2,7 +2,7 @@
 
 La presencia de incendios forestales en los cerros orientales de Bogotá representa una problemática crítica debido a la importancia ecológica y ambiental de esta zona. Factores como la sequía, el aumento puntual de la temperatura (por encima de los rangos habituales de 8.4°C a 13°C) y la intervención humana han incrementado el riesgo de incidentes que pueden propagarse rápidamente y causar daños considerables.
 
-Ante ello, se plantea el desarrollo de un sistema IoT de detección temprana de incendios que permita monitorear en tiempo real variables clave como temperatura, concentración de humo y/o llama, así como la presencia de gases (especialmente CO y CO₂). Este sistema se enfoca en brindar una notificación in situ a las autoridades y grupos de emergencia, de modo que la respuesta sea rápida y efectiva. La propuesta incluye la implementación de un prototipo funcional basado en un microcontrolador de bajo costo (por ejemplo, ESP32, Arduino o Intel Galileo) y la incorporación de sensores y actuadores cuidadosamente seleccionados según las restricciones identificadas.
+Ante ello, se plantea el desarrollo de un sistema IoT de detección temprana de incendios que permita monitorear en tiempo real variables clave como temperatura, concentración de humo y/o llama, así como la presencia de gases (especialmente CO y CO₂). Este sistema se enfoca en brindar una notificación in situ a las autoridades y grupos de emergencia, de modo que la respuesta sea rápida y efectiva. La propuesta incluye la implementación de un prototipo funcional basado en un microcontrolador de bajo costo (por ejemplo, ESP32, Arduino o Intel Galileo), la incorporación de sensores y actuadores cuidadosamente seleccionados según las restricciones, esos sensores permiten la obtención de datos para integrar un tablero de control donde las autoridades pueden visualizar el valor actual y un histórico reciente de las variables físicas de interés, así como recibir notificaciones de cualquier eventualidad y desactivar alarmas físicas.
 
 # 1.2 Motivación y justificación
 
@@ -24,7 +24,7 @@ Esta Wiki se encuentra organizada en secciones que describen de manera progresiv
 Presenta el problema, los objetivos, la importancia del proyecto y la manera en que se estructurará la información.
 
 2. **Solución Propuesta**
-Explica las restricciones de diseño, la arquitectura de hardware y software, y los criterios de selección de componentes y configuración del sistema.
+Explica las restricciones de diseño, la arquitectura de hardware y software, desarrollo teórico modular, esquemático de hardware diseñados y estándares de diseño de ingeniería aplicados.
 
 3. **Configuración Experimental, Resultados y Análisis**
 Describe el entorno de pruebas, la forma en que se evaluó la funcionalidad del prototipo y los datos obtenidos durante las validaciones.
@@ -38,4 +38,4 @@ Cierra con un balance general de la solución alcanzada, los desafíos que surgi
 6. **Anexos**
 Incluye el código fuente documentado, esquemáticos de hardware, datos complementarios y el video que demuestra la validación del prototipo en funcionamiento.
 
-Este abordaje garantiza que el lector disponga de una visión integral de cómo se desarrolló y validó el sistema, desde sus fundamentos conceptuales hasta la implementación técnica y las pruebas de campo.
+Este abordaje garantiza que el lector disponga de una visión integral de cómo se desarrolló y validó el sistema, desde sus fundamentos conceptuales hasta la implementación técnica y las pruebas de campo, además garantiza que el tablero de control cumpla con los objetivos planteados siendo de valor para las autoridades locales.
